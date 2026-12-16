@@ -1,0 +1,10 @@
+- [Home](home.md)
+- [Welcome](welcome.md)
+- [Session 1 · Why Publish Openly?](session-01.md)
+- [Session 2 · Writing in Markdown](session-02.md)
+- [Session 3 · Publishing and Sharing](session-03.md)
+- [Keep Going](contact.md)
+- **Quick Links**
+  - [Shared Notes](https://docs.google.com/document/)
+  - [Slides](https://docs.google.com/presentation/)
+  - [Workshop Feedback](https://forms.google.com/)
