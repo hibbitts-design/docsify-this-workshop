@@ -56,7 +56,7 @@ To add a session:
 > [!TIP]
 > Session banner images go in the `images/` folder.
 
-**Present a session:** each session page doubles as its slides. Its **Present this session** link opens it with the Docsify-This presentation settings – large type and dark mode, with the sidebar closed and the arrow keys moving between pages. After copying this template, change `hibbitts-design/docsify-this-workshop` in those links to your own repository.
+**Present a session:** each session page doubles as its slides. Its **Present this session** link opens it in a new tab with the Docsify-This presentation settings – large type and dark mode, with the sidebar closed and the arrow keys moving between pages. After copying this template, change `hibbitts-design/docsify-this-workshop` in those links to your own repository.
 
 Docsify-This Examples
 ---

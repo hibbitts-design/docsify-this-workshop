@@ -21,7 +21,7 @@
 - **Move:** the same files go to another tool or platform when you're ready
 - **Reuse:** the Markdown files are the source – yours to adapt, and anyone's to reuse with your licence
 
-**Present this session:** [on a projector or shared screen](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=session-01.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true) – this page in large type, in dark mode
+**Present this session:** [on a projector or shared screen](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=session-01.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true ":target=_blank") – this page in large type, in dark mode
 
 ## Activity: Choose a Licence
 
