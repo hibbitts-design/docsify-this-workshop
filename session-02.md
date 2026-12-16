@@ -13,7 +13,7 @@
 
 **Plain Markdown:** a simple text format for web pages – `**bold**`, `## Heading`, `- list item`. It's supported almost everywhere, from GitHub and note-taking apps to Google Docs.
 
-**Slides:** [Session 2 slides](#) – *add your link here*
+**Present this session:** [on a projector or shared screen](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=session-02.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true) – this page in large type, in dark mode
 
 ## Markdown Basics
 

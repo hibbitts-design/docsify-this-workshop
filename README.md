@@ -41,10 +41,10 @@ Make It Yours
 
 - `home.md` – the workshop's title, date, time and place, what people leave with, and what to bring
 - `welcome.md` – how the workshop runs, breaks and where to get help
-- `agenda.md` – each session with its slides, activities and times, plus the breaks
+- `agenda.md` – each session with its activities and times, a link to present it, and the breaks
 - `session-01.md` to `session-03.md` – learning objectives, a short introduction and a hands-on activity
-- `resources.md` and `contact.md` (Keep Going) – slides, tools, next steps and the facilitator's contact details
-- `_sidebar.md` – the sessions and the Quick Links for shared notes, slides and feedback
+- `resources.md` and `contact.md` (Keep Going) – links to present each session, tools, next steps and the facilitator's contact details
+- `_sidebar.md` – the sessions and the Quick Links for shared notes and feedback
 - `_navbar.md` – the site title and the Agenda, Resources and Contact links
 
 To add a session:
@@ -55,6 +55,8 @@ To add a session:
 
 > [!TIP]
 > Session banner images go in the `images/` folder.
+
+**Present a session:** each session page doubles as its slides. Its **Present this session** link opens it with the Docsify-This presentation settings – large type and dark mode, with the sidebar closed and the arrow keys moving between pages. After copying this template, change `hibbitts-design/docsify-this-workshop` in those links to your own repository.
 
 Docsify-This Examples
 ---

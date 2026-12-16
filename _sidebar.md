@@ -6,5 +6,4 @@
 - [Keep Going](contact.md)
 - **Quick Links**
   - [Shared Notes](https://docs.google.com/document/)
-  - [Slides](https://docs.google.com/presentation/)
   - [Workshop Feedback](https://forms.google.com/)
