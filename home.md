@@ -13,7 +13,7 @@
 
 </blockquote>
 
-# Before You Arrive
+# Before You Start
 * Create a free [GitHub](https://github.com) or [Codeberg](https://codeberg.org) account <span class='badge'> Needed for Session 2</span>
 * Bring a laptop – everything happens in your browser, with nothing to install
 * Think of one page you'd like to share with your learners this term
