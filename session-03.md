@@ -13,7 +13,7 @@
 
 **How Docsify-This helps:** your page stays a Markdown file in your repository – [Docsify-This](https://docsify-this.net) shows it as a web page, with no web server to set up.
 
-**Present this session:** [on a projector or shared screen](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=session-03.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true ":target=_blank") – this page in large type, in dark mode
+**Present this session:** [on a projector or shared screen](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-site/main&homepage=session-03.md&sidebar=true&loadSidebar=_sidebar.md&close-sidebar=true&pagination=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true ":target=_blank") – this page in large type, in dark mode
 
 ## Activity: Publish Your Page
 
