@@ -1,4 +1,3 @@
-- [Home](home.md)
 - [Welcome](welcome.md)
 - [Session 1 · Why Publish Openly?](session-01.md)
 - [Session 2 · Writing in Markdown](session-02.md)
