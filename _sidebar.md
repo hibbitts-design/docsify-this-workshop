@@ -6,3 +6,6 @@
 - **Quick Links**
   - [Shared Notes](https://docs.google.com/document/)
   - [Workshop Feedback](https://forms.google.com/)
+- **Docsify-This Template Info**
+  - [GitHub Repository](https://github.com/hibbitts-design/docsify-this-workshop)
+  - [ReadMe](https://github.com/hibbitts-design/docsify-this-workshop/blob/main/README.md)
