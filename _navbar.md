@@ -1,5 +1,4 @@
 - [Open Publishing in an Afternoon](home.md ":class=site-title")
-- [Home](home.md)
 - [Agenda](agenda.md)
 - [Resources](resources.md)
 - [Contact](contact.md)
